@@ -1,0 +1,57 @@
+# Python byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Django
+*.log
+logs/
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+static/
+staticfiles/
+media/
+*.pot
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+nosetests.xml
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
